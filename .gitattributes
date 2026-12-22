@@ -1,0 +1,2 @@
+# Ham veri dosyalarının satır sonları değiştirilmeden korunur (SHA-256 özetleri aynı kalır)
+data/raw/* -text

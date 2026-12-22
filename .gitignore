@@ -1,0 +1,30 @@
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# Python önbellek ve derleme dosyaları
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter kontrol noktaları
+.ipynb_checkpoints/
+
+# Düzenleyici ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ortam değişkenleri ve gizli bilgiler
+.env
+.env.*
+*.key
+*.pem
+
+# Geçici dosyalar
+*.tmp
+*.log
