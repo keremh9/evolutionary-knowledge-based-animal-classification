@@ -68,3 +68,16 @@ Derin öğrenme veya standart makine öğrenmesi sınıflandırıcısı temel y�
 - [x] Aşama 1: Veri seti ve proje altyapısı – tamamlandı (rapor: `STAGE_01_REPORT.md`; 16 özellik / benzersiz vektör düzeltmeleri `STAGE_02_REPORT.md`'de)
 - [x] Aşama 2: Veri hazırlama ve eğitim-test ayrımı – tamamlandı (rapor: `STAGE_02_REPORT.md`)
 - [ ] Aşama 3+: sınıflandırma kuralları, genetik algoritma, grafikler – talimat bekleniyor
+
+
+## Teknik projenin tamamlanması (Aşama 3–10)
+- Tek Notebook korunarak 60 hücreye (33 kod hücresi) genişletildi. Orijinal ham veri ve split CSV dosyaları byte düzeyinde değişmedi.
+- Kısıtlı Horn kuralları; Rule, KnowledgeBasedAgent.tell/ask; açık yokluk, UNKNOWN, CONFLICT ve örnek bazlı gerçek izolasyonu.
+- 8 manuel kural, yalnız eğitimde seçilmiş 54 ek aday; toplam 62 aday. TELL/ASK ve hızlı kural eşleşme matrisi eşitliği denetlendi.
+- Fitness = doğruluk − 0.002×kural sayısı − 0.0005×atom sayısı − 0.10×conflict oranı.
+- GA: 40 popülasyon, 35 nesil ve başlangıç popülasyonu, 0.04 mutasyon, 0.8 çaprazlama, 3 turnuva, elitizm. GA ve random 42–51 tohumları, her biri 1440 fitness değerlendirmesi.
+- Mutasyon duyarlılık deneyi: 0, 0.04, 0.15 (5 tohum, sadece eğitim); nihai parametreler değiştirilmedi.
+- Nihai test metrikleri optimizasyon ve tüm modeller kilitlendikten sonra hesaplandı.
+- 33 kod hücresi IPython tek işlem içi ortamda hatasız yürütüldü; normal Jupyter kernel soketleri çalışma ortamında engellendi. Gerçek çıktı ve görseller Notebook içine gömüldü.
+- 7 PNG; ayrıntılı CSV'ler, seçilmiş model maskeleri ve deney ortamı results/ altında.
+- [x] Teknik aşamalar 3–10 tamamlandı. Akademik rapor ve beş dakikalık sunum ayrı hazırlanacaktır.
